@@ -58,6 +58,6 @@ SCT_ML_1
 
 ### Output
 
-- Predicts the price of a house based on user input.
-- Displays model performance.
-- Generates a graph comparing actual and predicted prices.
+### House Price Prediction Graph
+
+![House Price Prediction](images/house_prediction.png)
